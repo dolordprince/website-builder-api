@@ -4,8 +4,8 @@
   "description": "Production Python FastAPI agent backend",
   "main": "main.py",
   "scripts": {
-    "build": "echo 'No frontend build step required for Python API backend'",
-    "start": "uvicorn main:app --host 0.0.0.0 --port $PORT"
+    "build": "pip install -r requirements.txt",
+    "start": "python -m uvicorn main:app --host 0.0.0.0 --port $PORT"
   },
   "dependencies": {}
 }
